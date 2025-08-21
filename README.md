@@ -21,7 +21,7 @@ This project is intended for testing the Wizju IPTV Player (https://github.com/j
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/j2jstudio/xtream-codes-mock-ap.git
+    git clone https://github.com/j2jstudio/xtream-codes-mock-api.git
     cd xtream-codes-mock-api
     ```
 
